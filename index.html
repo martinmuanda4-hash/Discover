@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Discover – Sortir à Kinshasa</title>
+<meta name="description" content="Trouve où sortir à Kinshasa selon ton budget, ta commune et l'ambiance, sans mauvaise surprise.">
+<meta name="theme-color" content="#4B2A7B">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Animation d'ouverture : le pin se dessine, l'étoile apparaît, le nom se révèle -->
+<div id="splash" role="img" aria-label="Discover, découvre Kinshasa autrement">
+  <span class="sp-orb o1"></span>
+  <span class="sp-orb o2"></span>
+  <svg class="sp-logo" viewBox="0 0 120 130" width="132" height="143" aria-hidden="true">
+    <ellipse class="sp-ripple sp-r1" cx="60" cy="118" rx="14" ry="5"/>
+    <ellipse class="sp-ripple sp-r2" cx="60" cy="118" rx="14" ry="5"/>
+    <path class="sp-pin" pathLength="1" d="M60 112C60 112 22 76 22 48a38 38 0 0 1 76 0c0 28-38 64-38 64z"/>
+    <path class="sp-star" d="M60 27Q61.6 46.4 81 48Q61.6 49.6 60 69Q58.4 49.6 39 48Q58.4 46.4 60 27Z"/>
+  </svg>
+  <div class="sp-word" aria-hidden="true">
+    <span style="--i:0">D</span><span style="--i:1">i</span><span style="--i:2">s</span><span style="--i:3">c</span><span style="--i:4">o</span><span style="--i:5">v</span><span style="--i:6">e</span><span style="--i:7">r</span>
+  </div>
+  <p class="sp-tag" aria-hidden="true">Découvre Kinshasa autrement</p>
+  <p class="sp-skip" aria-hidden="true">Touche pour passer</p>
+</div>
+
+<div id="app">
+  <main id="screen" tabindex="-1"></main>
+  <nav id="tabs" aria-label="Navigation principale"></nav>
+  <div id="sheet-root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/store.js"></script>
+<script src="js/guide.js"></script>
+<script src="js/app.js"></script>
+<script src="js/splash.js"></script>
+</body>
+</html>
